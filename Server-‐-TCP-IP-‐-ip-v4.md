@@ -23,4 +23,4 @@ void Listen();
 ```
 
 
-# For other functions, please refer to ([]())
+# For other functions, please refer to ([HPNS::Internal::Base_NetworkObject](https://github.com/Half-People/HPNetworkSystem/wiki/Network-system-basic-(HPNS::Internal::Base_NetworkObject)))
